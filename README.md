@@ -14,7 +14,7 @@
 
 ## 🎓 About Me
 
-- 🏫 3rd Year Computer Engineering Student at **RMD Sinhgad School of Engineering, Pune**
+- 🏫 4th Year Computer Engineering Student at **RMD Sinhgad School of Engineering, Pune**
 - 💻 Passionate about **Software Development** and **Problem Solving**
 - 🌱 Currently building projects with **Java**, **JavaScript**, and **React**
 - 🎯 Actively seeking **Software Development Internship** opportunities
